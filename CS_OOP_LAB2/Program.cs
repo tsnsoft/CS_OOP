@@ -21,7 +21,7 @@ namespace CS_OOP_LAB2
 
             // ---------------------------------------------
 
-            Person4 person = null;
+            Person4 person0 = null;
 
             Console.Write("number (2..5): ");
             int n = Convert.ToInt32(Console.ReadLine());
@@ -31,14 +31,17 @@ namespace CS_OOP_LAB2
                 Console.Write("fio: "); string fio = Console.ReadLine();
                 Console.Write("year: "); int year = Convert.ToInt32(Console.ReadLine());
                 Console.Write("inn: "); string inn = Console.ReadLine();
-                person = new Person4(fio, year, inn);
+                Person4 person = new Person4(fio, year, inn);
+                if (person0 == null) {
+                	person0 = person;
+                }
                 list.Add(person);
                 map.Add(i + 10, person);
                 set.Add(person);
             }
             Console.WriteLine();
 
-            list.Remove(person); map.Remove(0); set.Remove(person);
+            list.Remove(person0); map.Remove(10); set.Remove(person0);
 
             list[0].Fio = "*" + list[0].Fio;
             map[1].Fio = "*" + map[1].Fio;
