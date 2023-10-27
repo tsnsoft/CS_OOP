@@ -1,7 +1,5 @@
-﻿
-Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.5.33424.131
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+VisualStudioVersion = 12.0.20827.3
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CS_OOP_LAB3", "CS_OOP_LAB3.csproj", "{1C13DD54-F16F-4A83-8CF9-3018028C6DF2}"
 EndProject

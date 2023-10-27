@@ -1,0 +1,6 @@
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\bin\Debug\CS_OOP_LAB3.exe.config
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\bin\Debug\CS_OOP_LAB3.exe
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\bin\Debug\CS_OOP_LAB3.pdb
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\obj\Debug\CS_OOP_LAB3.csprojResolveAssemblyReference.cache
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\obj\Debug\CS_OOP_LAB3.exe
+D:\Projects\VisualStudioProjects\CS_OOP\CS_OOP_LAB3\obj\Debug\CS_OOP_LAB3.pdb
